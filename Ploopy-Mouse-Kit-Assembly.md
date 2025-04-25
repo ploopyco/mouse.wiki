@@ -140,6 +140,8 @@ Prepare the following components:
 - Side Button Frame
 - Plastic screw x2
 
+*NOTE*: As you gather these screws, you will notice that three screws in your kit are **longer** than the rest. For now, only use the **short** screws. When it's time to use the long screws, these instructions will explicitly state that you should do so.
+
 ## Step 14: Assemble the Side Buttons
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLVRET5PTb7LaHCqf04Ak-ZtOtKSbIU-GbjDaeqWBNho2--3vvtlQfyjKiFX3VhfVxmRCIzH2ZSkGJ0q1FvVmI75mxnyVr6Sag8u4wrTtp1KySSzsLijinzUJi3rP-w8anhkCyYQIQS3MQ3-dj5jFSvZ=w1163-h775-no?authuser=0)
@@ -184,7 +186,8 @@ Prepare the following components:
 - Assembled Scroll Wheel
 - Assembled Body
 - Right Mouse Buttons
-- Plastic screw x3
+- **Short** plastic screw x1
+- **Long** plastic screw x2
 
 ## Step 19: Place the Assembled Scroll Wheel into the Body
 
@@ -198,6 +201,7 @@ Prepare the following components:
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLWEuPEdvIhYhMXUvcWiWSPR73jqu8H6GnFRVWGT1-FtBJbnhqJrlmNkrLsd4CbAGtb2faiU8EaLxTxWd4j_q0hp9buan_tk5gB0glt_BnBz86bUrmsl0QuDxGco_fpZBlgCM2II7hn4CIvu2pONDAXt=w1163-h775-no?authuser=0)
 
+- Use the **short** screw here.
 - **The screw goes through the Right Mouse Buttons, through the Internal Frame, and then into the Base.**
 - It may be a bit tricky to screw all three parts together at the same time, so take your time.
 - Don't tighten this screw all the way down yet. We'll get to that in a bit. The screw should be tight enough to prevent the Right Mouse Buttons from lifting up, but you should still be able to freely twist the Internal Frame.
@@ -208,6 +212,7 @@ Prepare the following components:
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLX0o3Tw0MB_RCGc0G2-qMxvB7oJ9LA_24VJ9INm4RKKdSzSZLRU6bwFoO7PqIugSCtDMYB-nvuOfqsVYzLDWyGHdhuRhQKlMA9Lj5Py4ZezbjVNsmqlgW9OUuEypay6n2hmf6ovdoE2MRkgDtPklPKB=w1163-h775-no?authuser=0)
 
+- Use the **long** screw here.
 - After you've lined up the Assembled Side Buttons with the Internal Frame, insert the front screw (as shown in the picture).
 - Again, don't tighten this screw all the way down quite yet.
 
@@ -215,6 +220,7 @@ Prepare the following components:
 
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLV5V6O4mGTBdzBTJUxdB4-0K1tXuL8LIletNQoxBq_6duZMtLJO-xeyuPQBpsRLmvurHG3v6lnqSXXlZVQn3RFnlDtRRMoiiZWAfknfsuSznofzl7VGvHn_daVDOK6Dlh9BoDEGDw5Jpa1iii0d8z6f=w1163-h775-no?authuser=0)
 
+- Use the **long** screw here.
 - This screw is a bit tricky to get in; you'll have to screw it in through a hole in the Body.
 - Again, take your time and be patient.
 - Note that, when properly installed, the "back" button will be slightly recessed into the body, and will not align with the "front" button. This is intentional.
@@ -233,9 +239,9 @@ Prepare the following components:
 
 ## Step 24: Screw the Top down
 
-*Remember Step 0!*
-
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLXK30NkrUuwtEnUe-8XdoWjwwxVrepI83rtmAbHLYEOHc45ywcGEzIGj8nFWZSrEmR7lVjz4L9X-hsGmT8jl6IHVYpkcdUb8gYfRuYRVfTrrotInPrUz4bd_JE6_8GQ3fo3Z8sRdfyvE2ootVvLX3RV=w1163-h775-no?authuser=0)
+
+- Use the **long** screw here.
 
 ## Step 25: Adjust the Top (OPTIONAL)
 
