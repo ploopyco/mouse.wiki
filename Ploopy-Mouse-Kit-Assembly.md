@@ -54,6 +54,8 @@ The PMW-3360 chip will come in a small piece of foam. Go ahead and remove the ch
 
 ## Step 4: Solder PMW-3360 sensor to printed circuit board
 
+> 🚨 **Reminder**: Ploopy's limited warranty does **NOT** cover damage due to incorrect soldering. If you don't feel confident, practice first, or ask someone who is experienced.
+
 ![enter image description here](https://lh3.googleusercontent.com/pw/AM-JKLXr-q9ro-VfLIDcnTs-prxHj7KWpScMOXOnIFUcF16-Hb8_G2DOqyvh6t8oGJa9xb097WjbPm36lM8uLOMcVNjrpd8GJgCk1Qz7-RA2JRVnW0OONj3bdfG27yuhmX2Havx1-OBKLfjpNSdBymwmZ8M8=w1163-h775-no?authuser=0)
 
 Before soldering:
